@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#10091d">
+<title>New Year Surprise for Tamanna Tasrin</title>
+<link href="https://fonts.googleapis.com/css2?family=Itim&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<main>
+<section class="screen" id="start">
+  <div class="eyebrow">A little something, just for you, Tamanna</div>
+  <h1 class="title">Something is<br><span class="accent">waiting for you.</span></h1>
+  <p class="sub">A tiny pause from the noise of the world.<br>Take your time, <span data-text="nick0"></span>.</p>
+  <button data-go="hold">Open your surprise ✨</button>
+</section>
+
+<section class="screen hidden" id="hold">
+  <div class="panel">
+    <h1 class="heading">A little surprise for <br>My Baby Girl</span></h1>
+    <p class="sub">Before this year begins</p>
+    <button class="heart" id="heart" aria-label="Press and hold the heart">
+      <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" pathLength="100"/></svg>♥</button>
+    <p class="sub" id="holdText">Tap and hold, Cutie</p>
+  </div>
+</section>
+
+<section class="screen hidden" id="distract">
+  <h1 class="heading">Something is waiting for you</h1>
+  <p class="sub">Move the little distractions aside, <span data-text="nick1"></span></p>
+  <div class="panel stage" id="stage">
+    <button class="gift" id="gift" aria-label="Open the gift" disabled>🎁</button>
+    <div class="drag chip c1"><i>📍</i>Distance</div>
+    <div class="drag chip c2"><i>🧠</i>Stress</div>
+    <div class="drag chip c3"><i>💼</i>Work</div>
+    <div class="drag chip c4"><i>🌧️</i>Bad Days</div>
+  </div>
+  <p class="sub quote" data-text="quote0"></p>
+</section>
+
+<section class="screen hidden" id="ticket">
+  <div class="eyebrow">A little promise for the year ahead</div>
+  <div class="ticket">
+    <div class="ticket-star">✦</div>
+    <h2>GOLDEN TICKET</h2>
+    <p>VALID FOR EVERY DAY AHEAD</p>
+    <h3>Unlimited Smiles, love &amp; support</h3>
+    <p>No expiry date. No conditions.<br>Just a reminder that Sweetie, you deserve kindness, patience, peace, and all the warmth you bring into my world.</p>
+  </div>
+  <button id="claim">Claim your ticket →</button>
+</section>
+
+<section class="screen hidden" id="moments">
+  <div class="eyebrow">A few little reminders</div>
+  <h1 class="title">Something to keep.</h1>
+  <p class="sub">Tap each card. A small reminder is waiting inside.</p>
+  <div class="panel">
+    <div class="cards">
+      <button class="mini" data-message="0"><span>☀️</span>Good days<small>tap to open</small></button>
+      <button class="mini" data-message="1"><span>🌧️</span>Hard days<small>tap to open</small></button>
+      <button class="mini" data-message="2"><span>🌱</span>New beginnings<small>tap to open</small></button>
+      <button class="mini" data-message="3"><span>✨</span>Never forget<small>tap to open</small></button>
+    </div>
+    <div class="reveal" id="reveal" aria-live="polite">Choose a card to read its message.</div>
+  </div>
+  <button data-go="photo">One more thing →</button>
+</section>
+
+<section class="screen hidden" id="photo">
+  <h1 class="heading">Some moments from this year</h1>
+  <p class="sub">Drag them around, <span data-text="nick2"></span></p>
+  <div class="board" id="board"></div>
+  <button data-go="greet">Open your card →</button>
+</section>
+
+<section class="screen hidden" id="greet">
+  <h1 class="heading">For <span data-text="nick3"></span></h1>
+  <p class="sub">Tap the card to read</p>
+  <div class="book" id="book">
+    <div class="inside" tabindex="0"><p data-text="cardMessage"></p></div>
+    <button class="cover" id="cover" aria-label="Open greeting card">
+      <span>🎉🎊🎉</span><b>HAPPY<br>NEW YEAR<br><em data-text="year"></em></b><span>⛄ 🧸</span></button>
+  </div>
+  <button class="hidden" id="toLetter" data-go="letter">Read your letter →</button>
+</section>
+
+<section class="screen hidden" id="letter">
+  <div class="eyebrow">For <span data-text="name"></span>, with warmth</div>
+  <article class="letter">
+    <h2>Happy New Year, <span data-text="name"></span>! ♡</h2>
+    <p data-text="letter"></p>
+    <p class="signature" data-text="signature"></p>
+  </article>
+  <button id="celebrate"></button>
+  <p class="footer" data-text="quote1"></p>
+</section>
+</main>
+</body>
+</html>
